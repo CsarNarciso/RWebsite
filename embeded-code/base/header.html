@@ -19,3 +19,84 @@
         </a>
     </nav>
 </header>
+
+<style>
+    header {
+        height: 96px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 5%;
+        background: #fff;
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        border-bottom: 1px solid #edf0ee
+    }
+
+    .logo {
+        width: 205px;
+        height: auto;
+        display: block
+    }
+
+    .menu {
+        display: none
+    }
+
+    nav {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        font-size: 13px
+    }
+
+    nav a:hover {
+        color: var(--teal)
+    }
+
+    .nav-cta {
+        border: 1px solid var(--line);
+        padding: 14px 18px
+    }
+
+    .nav-cta span {
+        margin-left: 20px
+    }
+
+    @media(max-width:480px) {
+        header {
+            height: 77px;
+        }
+
+        .logo {
+            width: 160px;
+        }
+
+        .menu {
+            display: flex;
+            gap: 15px;
+            border: 0;
+            background: none;
+            color: var(--ink);
+            padding: 10px
+        }
+
+        nav {
+            display: none;
+            position: absolute;
+            top: 77px;
+            left: 0;
+            right: 0;
+            background: white;
+            box-shadow: 0 20px 20px #173b4010;
+            padding: 20px 5%;
+            align-items: stretch;
+            flex-direction: column
+        }
+
+        nav a {
+            padding: 14px
+        }
+    }
+</style>

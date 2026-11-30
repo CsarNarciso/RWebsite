@@ -3,3 +3,42 @@
     <p>Equipamiento e infraestructura hospitalaria.</p>
     <a href="#inicio">Volver al inicio ↑</a>
 </footer>
+
+<style>
+    footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 38px 5%;
+        gap: 20px
+    }
+
+    footer p,
+    footer a {
+        font-size: 11px;
+        color: var(--muted)
+    }
+
+    .logo {
+        width: 205px;
+        height: auto;
+        display: block
+    }
+
+    @media(max-width:480px) {
+        footer {
+            flex-wrap: wrap;
+            padding: 30px 6%
+        }
+
+        footer p {
+            width: 100%;
+            order: 3;
+            margin: 0
+        }
+
+        footer .logo {
+            width: 150px
+        }
+    }
+</style>

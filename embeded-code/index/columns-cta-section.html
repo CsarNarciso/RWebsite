@@ -14,3 +14,171 @@
         </div>
     </div>
 </section>
+
+<style>
+    /* Device section */
+    .device-section {
+        --device-blue: #0b6ff0;
+        --device-blue-dark: #0753bf;
+        display: grid;
+        grid-template-columns: 1.32fr 1fr;
+        align-items: center;
+        gap: 60px;
+        padding: 78px 9.5%;
+        background: #fff;
+        border-bottom: 1px solid #e7edec;
+        scroll-margin-top: 96px;
+        padding-left: 11%;
+        padding-right: 11%
+    }
+
+    /* Device art */
+    .device-art {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 0;
+    }
+
+    .device-art img {
+        width: 100%;
+        max-width: 660px;
+        max-height: 440px;
+        object-fit: contain;
+        mix-blend-mode: multiply;
+    }
+
+    .device-art-tall img {
+        width: auto;
+        max-width: 100%;
+        max-height: 520px;
+    }
+
+    /* The image is the direct link to product' details */
+    .device-media-link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        max-width: 660px;
+        cursor: pointer;
+    }
+
+    .device-media-link img {
+        transition: transform var(--transicion);
+    }
+
+    .device-media-link:hover img {
+        transform: scale(1.03);
+    }
+
+    .device-media-link:focus-visible {
+        outline: 3px solid var(--blue);
+        outline-offset: 8px;
+        border-radius: 12px;
+    }
+
+    /* Device copy */
+    .device-copy {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        min-width: 0;
+    }
+
+    .device-copy h2 {
+        margin: 0;
+        font-size: clamp(46px, 6vw, 92px);
+        font-weight: 700;
+        line-height: .96;
+        letter-spacing: -.045em;
+        color: #101c20;
+    }
+
+    .device-subtitle {
+        margin: 12px 0 0;
+        font-size: clamp(21px, 2.4vw, 36px);
+        font-weight: 500;
+        line-height: 1.15;
+        letter-spacing: -.015em;
+        color: #33454b;
+    }
+
+    /* Device actions */
+    .device-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        margin-top: 26px;
+    }
+
+    .device-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 13px 30px;
+        border: 1.5px solid transparent;
+        border-radius: 999px;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 1.2;
+        transition: background .25s ease, color .25s ease, border-color .25s ease, transform .25s ease;
+    }
+
+    .device-btn:hover {
+        transform: translateY(-2px);
+    }
+
+    .device-btn-solid {
+        background: var(--device-blue);
+        color: #fff;
+    }
+
+    .device-btn-solid:hover {
+        background: var(--device-blue-dark);
+    }
+
+    .device-btn-ghost {
+        background: #fff;
+        color: var(--device-blue);
+        border-color: var(--device-blue);
+    }
+
+    .device-btn-ghost:hover {
+        background: var(--device-blue);
+        color: #fff;
+    }
+
+    @media (max-width:480px) {
+        .device-section {
+            padding: 34px 6% 40px;
+        }
+
+        .device-copy h2 {
+            font-size: clamp(36px, 11vw, 54px);
+        }
+
+        .device-subtitle {
+            font-size: 20px;
+        }
+
+        .device-actions {
+            width: 100%;
+            gap: 12px;
+        }
+
+        .device-btn {
+            flex: 1 1 auto;
+            padding: 13px 20px;
+            font-size: 15px;
+        }
+
+        .device-art-tall img {
+            max-height: 280px;
+        }
+    }
+</style>

@@ -569,61 +569,7 @@ summary span {
     overflow: hidden
 }
 
-.contact {
-    background: var(--ink);
-    color: white
-}
 
-.contact .eyebrow {
-    color: var(--mint)
-}
-
-.contact h2 {
-    color: white
-}
-
-.contact p:not(.eyebrow) {
-    color: #c3d6d4;
-    font-size: 16px;
-    max-width: 560px
-}
-
-.contact-inner {
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    gap: 48px;
-    align-items: start
-}
-
-.contact-list {
-    list-style: none;
-    padding: 0;
-    margin: 24px 0 0;
-    display: flex;
-    flex-direction: column;
-    gap: 14px
-}
-
-.contact-item {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    color: white;
-    text-decoration: none;
-    font-size: 16px;
-    line-height: 1.4
-}
-
-a.contact-item:hover {
-    color: var(--mint)
-}
-
-.contact-icon {
-    width: 22px;
-    height: 22px;
-    flex: 0 0 22px;
-    color: var(--mint)
-}
 
 .contact-links {
     display: flex;
@@ -668,29 +614,6 @@ a.contact-item:hover {
 
 .contact-address p:not(.contact-address-label) {
     margin: 0 0 10px
-}
-
-.contact-map {
-    margin-top: 0;
-    width: 100%;
-    min-height: 420px;
-    aspect-ratio: 4 / 3;
-    border-radius: 12px;
-    overflow: hidden;
-    border: 1px solid #ffffff20
-}
-
-.contact-map iframe {
-    width: 100%;
-    height: 100%;
-    border: 0;
-    display: block
-}
-
-@media (max-width: 820px) {
-    .contact-inner {
-        grid-template-columns: 1fr
-    }
 }
 
 .catalog .eyebrow {
@@ -975,10 +898,6 @@ dialog::backdrop {
         font-size: 35px
     }
 
-    .eyebrow {
-        font-size: 9px
-    }
-
     .solution-grid {
         grid-template-columns: 1fr;
         gap: 27px
@@ -1212,10 +1131,6 @@ h2 {
     letter-spacing: -2px
 }
 
-.section {
-    padding: 100px 7%
-}
-
 .section-heading {
     margin-bottom: 80px
 }
@@ -1424,11 +1339,6 @@ summary {
     padding-bottom: 75px
 }
 
-.contact {
-    padding-top: 75px;
-    padding-bottom: 75px
-}
-
 @media(min-width:1600px) {
 
     .hero-copy,
@@ -1534,10 +1444,6 @@ summary {
         min-width: 0;
         font-size: 15px;
         padding: 20px 23px
-    }
-
-    .section {
-        padding: 65px 6%
     }
 
     h2 {
@@ -1655,14 +1561,8 @@ summary {
     grid-template-columns: 1fr 1.32fr
 }
 
-.device-reverse .device-art {
+.device-reverse {
     order: 2
-}
-
-.device-art-tall img {
-    width: auto;
-    max-width: 100%;
-    max-height: 520px
 }
 
 .device-section .pd-chips { justify-content: center; }

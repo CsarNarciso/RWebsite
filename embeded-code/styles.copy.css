@@ -155,21 +155,6 @@ p {
     margin-bottom: 30px
 }
 
-.button {
-    display: inline-flex;
-    gap: 30px;
-    justify-content: space-between;
-    align-items: center;
-    background: var(--teal);
-    color: white;
-    padding: 18px 23px;
-    font-size: 13px
-}
-
-.button:hover {
-    background: var(--ink)
-}
-
 .hero-foot {
     display: flex;
     align-items: center;
@@ -1090,42 +1075,6 @@ body {
     color: var(--muted)
 }
 
-.hero-cta {
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 32px;
-    background: var(--teal);
-    color: #fff;
-    padding: 48px 7%
-}
-
-.hero-cta p {
-    font-size: clamp(30px, 3.5vw, 52px);
-    line-height: 1.15;
-    letter-spacing: -1.5px;
-    margin: 0;
-    font-weight: 400
-}
-
-.hero-cta strong {
-    font-weight: 400;
-    color: #fff
-}
-
-.hero-cta .button {
-    background: #fff;
-    color: var(--ink);
-    font-size: 16px;
-    padding: 23px 28px;
-    min-width: 275px
-}
-
-.hero-cta .button:hover {
-    background: var(--mint)
-}
-
 h2 {
     font-size: clamp(36px, 4.2vw, 64px);
     letter-spacing: -2px
@@ -1343,7 +1292,6 @@ summary {
 
     .hero-copy,
     .hero-caption,
-    .hero-cta,
     .section {
         padding-left: max(7%, calc((100vw - 1440px)/2));
         padding-right: max(7%, calc((100vw - 1440px)/2))
@@ -1428,23 +1376,6 @@ summary {
         margin-top: 12px
     }
 
-    .hero-cta {
-        padding: 35px 6%;
-        display: block
-    }
-
-    .hero-cta p {
-        font-size: 36px;
-        letter-spacing: -1px
-    }
-
-    .hero-cta .button {
-        margin-top: 26px;
-        width: 100%;
-        min-width: 0;
-        font-size: 15px;
-        padding: 20px 23px
-    }
 
     h2 {
         font-size: 42px;

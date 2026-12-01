@@ -2,3 +2,77 @@
     <p>Prepara tu espacio.<br><strong>Potencia el cuidado.</strong></p>
     <a class="button" href="#catalogo-index">Encuentra tu solución →</a>
 </section>
+
+<style>
+    .button {
+        display: inline-flex;
+        gap: 30px;
+        justify-content: space-between;
+        align-items: center;
+        background: var(--teal);
+        color: white;
+        padding: 18px 23px;
+        font-size: 13px
+    }
+
+    .button:hover {
+        background: var(--ink)
+    }
+
+    .hero-cta {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 32px;
+        background: var(--teal);
+        color: #fff;
+        padding-left: max(7%, calc((100vw - 1440px)/2));
+        padding-right: max(7%, calc((100vw - 1440px)/2));
+    }
+
+    .hero-cta p {
+        font-size: clamp(30px, 3.5vw, 52px);
+        line-height: 1.15;
+        letter-spacing: -1.5px;
+        margin: 0;
+        font-weight: 400;
+    }
+
+    .hero-cta strong {
+        font-weight: 400;
+        color: #fff;
+    }
+
+    .hero-cta .button {
+        background: #fff;
+        color: var(--ink);
+        font-size: 16px;
+        padding: 23px 28px;
+        min-width: 275px;
+    }
+
+    .hero-cta .button:hover {
+        background: var(--mint);
+    }
+
+    @media(max-width:650px) {
+        .hero-cta {
+            padding: 35px 6%;
+            display: block;
+        }
+
+        .hero-cta p {
+            font-size: 36px;
+            letter-spacing: -1px;
+        }
+
+        .hero-cta .button {
+            margin-top: 20px;
+            width: 100%;
+            min-width: 0;
+            font-size: 12px;
+            padding: 16px 18px;
+        }
+    }
+</style>

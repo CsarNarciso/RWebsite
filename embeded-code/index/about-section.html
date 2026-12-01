@@ -6,3 +6,70 @@
     </div>
     <img src="assets/Quienes%20Somos.webp" alt="Instalaciones de Regamsa Medical" loading="lazy">
 </section>
+
+<style>
+    .about {
+        background: #eaf1ee;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10%;
+        align-items: center
+    }
+
+    .about p:not(.eyebrow) {
+        font-size: 14px;
+        color: var(--muted);
+        max-width: 440px
+    }
+
+    .about h2 {
+        font-size: 36px
+    }
+
+    .about img {
+        width: 100%;
+        mix-blend-mode: multiply
+    }
+
+    .section {
+        padding: 100px 5%;
+        padding-left: max(7%, calc((100vw - 1440px)/2));
+        padding-right: max(7%, calc((100vw - 1440px)/2));
+    }
+
+    .eyebrow {
+        font-size: 11px;
+        letter-spacing: 2px;
+        font-weight: 600;
+        margin: 0 0 25px
+    }
+
+    @media(max-width:480px) {
+        .about {
+            grid-template-columns: 1fr;
+            gap: 20px
+        }
+
+        .section {
+            padding: 35px 5%;
+        }
+
+        .eyebrow {
+            font-size: 8px;
+        }
+    }
+
+    @media(prefers-reduced-motion: reduce) {
+        .about {
+            gap: 7%
+        }
+
+        .about p:not(.eyebrow) {
+            font-size: 20px
+        }
+
+        .about h2 {
+            font-size: clamp(36px, 3.7vw, 56px)
+        }
+    }
+</style>

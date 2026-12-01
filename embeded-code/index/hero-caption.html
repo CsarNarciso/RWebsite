@@ -1,3 +1,34 @@
 <div class="hero-caption">
     <h2>Ingeniería que acompaña el cuidado.</h2>
 </div>
+
+<style>
+    .hero-caption {
+        padding: 30px 7%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 25px;
+        background: #fff;
+        padding-left: max(7%, calc((100vw - 1440px)/2));
+        padding-right: max(7%, calc((100vw - 1440px)/2));
+    }
+
+    .hero-caption h2 {
+        font-size: clamp(22px, 2.3vw, 34px);
+        letter-spacing: -.8px;
+        margin: 0;
+    }
+
+    @media(max-width: 480px) {
+        .hero-caption {
+            padding: 25px 6%;
+            display: block
+        }
+
+        .hero-caption h2 {
+            font-size: 25px;
+            line-height: 1.15
+        }
+    }
+</style>

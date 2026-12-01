@@ -1055,21 +1055,6 @@ body {
     color: var(--mint)
 }
 
-.hero-caption {
-    padding: 30px 7%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 25px;
-    background: #fff
-}
-
-.hero-caption h2 {
-    font-size: clamp(22px, 2.3vw, 34px);
-    letter-spacing: -.8px;
-    margin: 0
-}
-
 .hero-caption>span {
     font-size: 12px;
     color: var(--muted)
@@ -1291,7 +1276,6 @@ summary {
 @media(min-width:1600px) {
 
     .hero-copy,
-    .hero-caption,
     .section {
         padding-left: max(7%, calc((100vw - 1440px)/2));
         padding-right: max(7%, calc((100vw - 1440px)/2))
@@ -1358,16 +1342,6 @@ summary {
 
     .hero-photo:after {
         background: linear-gradient(90deg, rgba(6, 28, 33, .88), rgba(6, 28, 33, .65) 48%, rgba(6, 28, 33, .16))
-    }
-
-    .hero-caption {
-        padding: 25px 6%;
-        display: block
-    }
-
-    .hero-caption h2 {
-        font-size: 25px;
-        line-height: 1.15
     }
 
     .hero-caption>span {

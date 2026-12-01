@@ -23,7 +23,7 @@
 
     .hero-photo {
         position: relative;
-        overflow: hidden
+        overflow: hidden;
     }
 
     .hero-photo>img {
@@ -31,14 +31,14 @@
         height: 100%;
         object-fit: cover;
         object-position: 53% center;
-        position: absolute
+        position: absolute;
     }
 
     .hero-photo:after {
         content: '';
         position: absolute;
         inset: 50% 0 0;
-        background: linear-gradient(transparent, #102f38c9)
+        background: linear-gradient(transparent, #102f38c9);
     }
 
     @media (max-width: 480px) {
@@ -47,15 +47,15 @@
         }
 
         .hero-photo {
-            height: 350px
+            height: 350px;
         }
 
         .hero-photo>img {
-            object-position: 55% center
+            object-position: 55% center;
         }
 
         .hero-photo:after {
-            background: linear-gradient(90deg, rgba(6, 28, 33, .88), rgba(6, 28, 33, .65) 48%, rgba(6, 28, 33, .16))
+            background: linear-gradient(90deg, rgba(6, 28, 33, .88), rgba(6, 28, 33, .65) 48%, rgba(6, 28, 33, .16));
         }
     }
 

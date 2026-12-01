@@ -1359,14 +1359,6 @@ summary {
     }
 }
 
-.device-reverse {
-    grid-template-columns: 1fr 1.32fr
-}
-
-.device-reverse {
-    order: 2
-}
-
 .device-section .pd-chips { justify-content: center; }
 .device-section .pd-cta { justify-content: center; }
 

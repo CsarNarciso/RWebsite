@@ -9,49 +9,123 @@
 </section>
 
 <style>
-    .hero {
-        display: grid;
-        grid-template-columns: 1.04fr 1fr;
-        min-height: 650px;
+    body {
+        margin: 0;
     }
 
-    .hero-copy {
-        padding: 64px 8% 30px 10%;
-        padding-left: max(7%, calc((100vw - 1440px)/2));
-        padding-right: max(7%, calc((100vw - 1440px)/2));
+    :root {
+        --mint: #65dac7;
+        --ink: #183b40;
+    }
+
+    .hero,
+    .hero *,
+    .hero *::before,
+    .hero *::after {
+        box-sizing: border-box;
+    }
+
+    h1 em {
+        font-style: normal;
+    }
+
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr;
+        position: relative;
+        isolation: isolate;
+        min-height: 660px;
+        height: min(760px, 76vh);
+        background: var(--ink);
+        overflow: hidden;
+        color: var(--ink);
+        font-family: Arial, Helvetica, sans-serif;
     }
 
     .hero-photo {
-        position: relative;
+        position: absolute;
+        inset: 0;
+        height: auto;
+        z-index: 0;
         overflow: hidden;
     }
 
     .hero-photo>img {
+        object-position: center 54%;
         width: 100%;
         height: 100%;
         object-fit: cover;
-        object-position: 53% center;
         position: absolute;
     }
 
     .hero-photo:after {
         content: '';
         position: absolute;
-        inset: 50% 0 0;
-        background: linear-gradient(transparent, #102f38c9);
+        inset: 0;
+        background: linear-gradient(90deg, rgba(6, 28, 33, .92) 0%, rgba(6, 28, 33, .77) 27%, rgba(6, 28, 33, .42) 54%, rgba(6, 28, 33, .12) 78%, rgba(6, 28, 33, .02) 100%);
     }
 
-    @media (max-width: 480px) {
+    .hero-copy {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 70px 7%;
+        color: #fff;
+    }
+
+    .hero h1 {
+        font-size: clamp(64px, 8.8vw, 142px);
+        font-weight: 500;
+        line-height: 1.01;
+        letter-spacing: -.055em;
+        margin: 0;
+        max-width: 1050px;
+    }
+
+    .hero h1 em {
+        color: var(--mint);
+    }
+
+    @media(min-width:1600px) {
         .hero-copy {
-            padding: 36px 6%;
+            padding-left: max(7%, calc((100vw - 1440px)/2));
+            padding-right: max(7%, calc((100vw - 1440px)/2));
+        }
+    }
+
+    @media(max-width:1000px) {
+        .hero {
+            min-height: 590px;
+        }
+    }
+
+    @media(max-width:650px) {
+        .hero {
+            display: grid;
+            flex-direction: column;
+            min-height: 540px;
+            height: 72svh;
+            max-height: 720px;
+        }
+
+        .hero-copy {
+            padding: 55px 6%;
+        }
+
+        .hero h1 {
+            font-size: clamp(50px, 12.5vw, 80px);
+            letter-spacing: -2.6px;
+            line-height: 1.06;
         }
 
         .hero-photo {
-            height: 350px;
+            height: auto;
         }
 
         .hero-photo>img {
-            object-position: 55% center;
+            object-position: 58% center;
         }
 
         .hero-photo:after {
@@ -60,56 +134,10 @@
     }
 
     @media(prefers-reduced-motion:reduce) {
-        .hero {
-            display: grid;
-            grid-template-columns: 1fr;
-            position: relative;
-            isolation: isolate;
-            min-height: 660px;
-            height: min(760px, 76vh);
-            background: var(--ink);
-            overflow: hidden;
-        }
-
-        .hero-photo {
-            position: absolute;
-            inset: 0;
-            height: auto;
-            z-index: 0;
-        }
-
-        .hero-photo>img {
-            object-position: center 54%;
-            width: 100%;
-            height: 100%;
-        }
-
-        .hero-photo:after {
-            inset: 0;
-            background: linear-gradient(90deg, rgba(6, 28, 33, .92) 0%, rgba(6, 28, 33, .77) 27%, rgba(6, 28, 33, .42) 54%, rgba(6, 28, 33, .12) 78%, rgba(6, 28, 33, .02) 100%);
-        }
-
-        .hero-copy {
-            position: relative;
-            z-index: 1;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            padding: 70px 7%;
-            color: #fff;
-        }
-
-        .hero h1 {
-            font-size: clamp(64px, 8.8vw, 142px);
-            font-weight: 500;
-            line-height: 1.01;
-            letter-spacing: -.055em;
-            margin: 0;
-            max-width: 1050px;
-        }
-
-        .hero h1 em {
-            color: var(--mint);
+        .hero *,
+        .hero *::before,
+        .hero *::after {
+            transition: none !important;
         }
     }
 </style>

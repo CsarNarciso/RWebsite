@@ -1,21 +1,62 @@
 <section class="device-section" id="columnas" aria-labelledby="device-column-title">
     <div class="device-art device-art-tall">
         <a class="device-media-link" href="producto.html?id=retractil">
-        <img src="assets/Secciones%20de%20Productos/Columnas%20cieliticas/Columna%20Cielitica%20Rectatil%207.webp" alt="Columna cielítica retráctil" loading="lazy">
+            <img src="assets/Secciones%20de%20Productos/Columnas%20cieliticas/Columna%20Cielitica%20Rectatil%207.webp" alt="Columna cielítica retráctil" loading="lazy">
         </a>
     </div>
 
     <div class="device-copy">
         <h2 id="device-column-title">Retráctil</h2>
         <p class="device-subtitle">Columna Cielítica</p>
+
         <div class="device-actions">
-        <a class="device-btn device-btn-solid" href="producto.html?id=retractil">Detalles</a>
-        <a class="device-btn device-btn-ghost" href="#contacto">Cotizar</a>
+            <a class="device-btn device-btn-solid" href="producto.html?id=retractil">Detalles</a>
+            <a class="device-btn device-btn-ghost" href="#contacto">Cotizar</a>
         </div>
     </div>
 </section>
 
 <style>
+    body {
+        margin: 0;
+    }
+
+    :root {
+        --blue: #0744af;
+        --ink: #183b40;
+        --transicion: 260ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    .device-section,
+    .device-section *,
+    .device-section *::before,
+    .device-section *::after {
+        box-sizing: border-box;
+    }
+
+    h2 {
+        font-weight: 400;
+        font-size: clamp(36px, 4.2vw, 64px);
+        line-height: 1.12;
+        letter-spacing: -2px;
+        margin: 0 0 20px;
+    }
+
+    p {
+        line-height: 1.7;
+    }
+
+    a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+        outline: 3px solid var(--blue);
+        outline-offset: 5px;
+    }
+
     /* Device section */
     .device-section {
         --device-blue: #0b6ff0;
@@ -28,8 +69,8 @@
         background: #fff;
         border-bottom: 1px solid #e7edec;
         scroll-margin-top: 96px;
-        padding-left: 11%;
-        padding-right: 11%
+        color: var(--ink);
+        font-family: Arial, Helvetica, sans-serif;
     }
 
     /* Device art */
@@ -46,12 +87,6 @@
         max-height: 440px;
         object-fit: contain;
         mix-blend-mode: multiply;
-    }
-
-    .device-art-tall img {
-        width: auto;
-        max-width: 100%;
-        max-height: 520px;
     }
 
     /* The image is the direct link to product' details */
@@ -88,7 +123,8 @@
         min-width: 0;
     }
 
-    .device-copy h2 {
+    .device-copy h2,
+    .device-copy h1 {
         margin: 0;
         font-size: clamp(46px, 6vw, 92px);
         font-weight: 700;
@@ -153,9 +189,59 @@
         color: #fff;
     }
 
-    @media (max-width:480px) {
+    .device-art-tall img {
+        width: auto;
+        max-width: 100%;
+        max-height: 520px;
+    }
+
+    .device-section:focus-within {
+        position: relative;
+        z-index: 1;
+    }
+
+    @media(min-width:1600px) {
         .device-section {
-            padding: 34px 6% 40px;
+            padding-left: 11%;
+            padding-right: 11%;
+        }
+    }
+
+    @media(max-width:1100px) {
+        .device-section {
+            gap: 40px;
+            padding: 60px 6%;
+        }
+
+        .device-art img {
+            max-height: 360px;
+        }
+    }
+
+    @media(max-width:820px) {
+        .device-section,
+        .device-reverse {
+            grid-template-columns: 1fr;
+            gap: 30px;
+            padding: 46px 6% 54px;
+        }
+
+        .device-art img {
+            max-height: 320px;
+        }
+
+        .device-art-tall img {
+            max-height: 380px;
+        }
+
+        .device-actions {
+            margin-top: 28px;
+        }
+    }
+
+    @media(max-width:520px) {
+        .device-section {
+            padding: 34px 6% 42px;
         }
 
         .device-copy h2 {
@@ -175,10 +261,6 @@
             flex: 1 1 auto;
             padding: 13px 20px;
             font-size: 15px;
-        }
-
-        .device-art-tall img {
-            max-height: 280px;
         }
     }
 </style>

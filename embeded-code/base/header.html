@@ -21,6 +21,40 @@
 </header>
 
 <style>
+    body {
+        margin: 0;
+    }
+
+    :root {
+        --teal: #0a808a;
+        --blue: #0744af;
+        --ink: #183b40;
+        --line: #d9e4e1;
+    }
+
+    header,
+    header *,
+    header *::before,
+    header *::after {
+        box-sizing: border-box;
+    }
+
+    a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    button {
+        font: inherit;
+        cursor: pointer;
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+        outline: 3px solid var(--blue);
+        outline-offset: 5px;
+    }
+
     header {
         height: 96px;
         display: flex;
@@ -31,46 +65,58 @@
         position: sticky;
         top: 0;
         z-index: 5;
-        border-bottom: 1px solid #edf0ee
+        border-bottom: 1px solid #edf0ee;
+        color: var(--ink);
+        font-family: Arial, Helvetica, sans-serif;
     }
 
     .logo {
         width: 205px;
         height: auto;
-        display: block
-    }
-
-    .menu {
-        display: none
+        display: block;
     }
 
     nav {
         display: flex;
         align-items: center;
         gap: 30px;
-        font-size: 13px
+        font-size: 13px;
     }
 
     nav a:hover {
-        color: var(--teal)
+        color: var(--teal);
     }
 
     .nav-cta {
         border: 1px solid var(--line);
-        padding: 14px 18px
+        padding: 14px 18px;
     }
 
     .nav-cta span {
-        margin-left: 20px
+        margin-left: 20px;
     }
 
-    @media(max-width:480px) {
+    .menu {
+        display: none;
+    }
+
+    @media(max-width:900px) {
+        nav {
+            gap: 15px;
+        }
+
+        .logo {
+            width: 175px;
+        }
+    }
+
+    @media(max-width:650px) {
         header {
             height: 77px;
         }
 
         .logo {
-            width: 160px;
+            width: 170px;
         }
 
         .menu {
@@ -79,7 +125,7 @@
             border: 0;
             background: none;
             color: var(--ink);
-            padding: 10px
+            padding: 10px;
         }
 
         nav {
@@ -92,11 +138,35 @@
             box-shadow: 0 20px 20px #173b4010;
             padding: 20px 5%;
             align-items: stretch;
-            flex-direction: column
+            flex-direction: column;
+        }
+
+        nav.open {
+            display: flex;
         }
 
         nav a {
-            padding: 14px
+            padding: 14px;
         }
     }
 </style>
+
+<script>
+    (function () {
+        var menu = document.querySelector('header .menu');
+        var nav = document.querySelector('header #nav');
+        if (!menu || !nav) return;
+
+        menu.addEventListener('click', function () {
+            var open = nav.classList.toggle('open');
+            menu.setAttribute('aria-expanded', open);
+        });
+
+        nav.querySelectorAll('a').forEach(function (a) {
+            a.addEventListener('click', function () {
+                nav.classList.remove('open');
+                menu.setAttribute('aria-expanded', 'false');
+            });
+        });
+    })();
+</script>

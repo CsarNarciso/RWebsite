@@ -3,6 +3,29 @@
 </div>
 
 <style>
+    body {
+        margin: 0;
+    }
+
+    :root {
+        --ink: #183b40;
+    }
+
+    .hero-caption,
+    .hero-caption *,
+    .hero-caption *::before,
+    .hero-caption *::after {
+        box-sizing: border-box;
+    }
+
+    h2 {
+        font-weight: 400;
+        font-size: clamp(36px, 4.2vw, 64px);
+        line-height: 1.12;
+        letter-spacing: -2px;
+        margin: 0 0 20px;
+    }
+
     .hero-caption {
         padding: 30px 7%;
         display: flex;
@@ -10,8 +33,8 @@
         justify-content: space-between;
         gap: 25px;
         background: #fff;
-        padding-left: max(7%, calc((100vw - 1440px)/2));
-        padding-right: max(7%, calc((100vw - 1440px)/2));
+        color: var(--ink);
+        font-family: Arial, Helvetica, sans-serif;
     }
 
     .hero-caption h2 {
@@ -20,7 +43,14 @@
         margin: 0;
     }
 
-    @media(max-width: 480px) {
+    @media(min-width:1600px) {
+        .hero-caption {
+            padding-left: max(7%, calc((100vw - 1440px)/2));
+            padding-right: max(7%, calc((100vw - 1440px)/2));
+        }
+    }
+
+    @media(max-width:650px) {
         .hero-caption {
             padding: 25px 6%;
             display: block;
